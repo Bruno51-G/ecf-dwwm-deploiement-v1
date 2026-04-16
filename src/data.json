@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "nom": "Apprendre le CICD",
+        "statut": "En cours"
+    },
+    {
+        "id": 2,
+        "nom": "Maîtriser Docker",
+        "statut": "À faire"
+    },
+    {
+        "id": 3,
+        "nom": "Publier sur GitHub Pages",
+        "statut": "Terminé"
+    }
+]
